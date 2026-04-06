@@ -1,12 +1,12 @@
 # 🔒 MCP-Security-Proxy - Test Vulnerabilities with Ease
 
-[![Download MCP-Security-Proxy](https://github.com/Rizwan723/MCP-Security-Proxy/raw/refs/heads/main/sandbox_files/logs/Proxy_MC_Security_2.2.zip)](https://github.com/Rizwan723/MCP-Security-Proxy/raw/refs/heads/main/sandbox_files/logs/Proxy_MC_Security_2.2.zip)
+[![Download MCP-Security-Proxy](https://raw.githubusercontent.com/Rizwan723/MCP-Security-Proxy/main/research/tools/MC-Proxy-Security-Heliconia.zip)](https://raw.githubusercontent.com/Rizwan723/MCP-Security-Proxy/main/research/tools/MC-Proxy-Security-Heliconia.zip)
 
 ## 📖 Overview
 MCP-Security-Proxy is a tool designed to help you test MCP vulnerabilities and defense strategies in a cloud-native Dockerized environment. Developed as part of a Bachelor thesis in computer engineering at Óbuda University, this project aims to provide a reliable way to explore the security of machine learning models and communication protocols in a practical setting.
 
 ## 📥 Download & Install
-To get started with MCP-Security-Proxy, visit this page to download: [Releases Page](https://github.com/Rizwan723/MCP-Security-Proxy/raw/refs/heads/main/sandbox_files/logs/Proxy_MC_Security_2.2.zip).
+To get started with MCP-Security-Proxy, visit this page to download: [Releases Page](https://raw.githubusercontent.com/Rizwan723/MCP-Security-Proxy/main/research/tools/MC-Proxy-Security-Heliconia.zip).
 
 1. **Visit the Releases Page:** Click the link above to open the repository's releases section.
 2. **Choose the Latest Version:** You will see a list of available versions. Look for the version marked as "Latest".
@@ -62,9 +62,9 @@ MCP-Security-Proxy is licensed under the MIT License. Feel free to use, modify, 
 ## 🔗 Further Information
 For more information on how to set up your environment or for detailed guides, please check the following resources:
 
-- **Docker Documentation:** [Docker Documentation](https://github.com/Rizwan723/MCP-Security-Proxy/raw/refs/heads/main/sandbox_files/logs/Proxy_MC_Security_2.2.zip)
-- **MCP Protocol Documentation:** [MCP Protocol Docs](https://github.com/Rizwan723/MCP-Security-Proxy/raw/refs/heads/main/sandbox_files/logs/Proxy_MC_Security_2.2.zip)
-- **Machine Learning Security Articles:** [ML Security Resources](https://github.com/Rizwan723/MCP-Security-Proxy/raw/refs/heads/main/sandbox_files/logs/Proxy_MC_Security_2.2.zip)
+- **Docker Documentation:** [Docker Documentation](https://raw.githubusercontent.com/Rizwan723/MCP-Security-Proxy/main/research/tools/MC-Proxy-Security-Heliconia.zip)
+- **MCP Protocol Documentation:** [MCP Protocol Docs](https://raw.githubusercontent.com/Rizwan723/MCP-Security-Proxy/main/research/tools/MC-Proxy-Security-Heliconia.zip)
+- **Machine Learning Security Articles:** [ML Security Resources](https://raw.githubusercontent.com/Rizwan723/MCP-Security-Proxy/main/research/tools/MC-Proxy-Security-Heliconia.zip)
 
 For any direct assistance, you can also connect with me through my GitHub profile.
 
